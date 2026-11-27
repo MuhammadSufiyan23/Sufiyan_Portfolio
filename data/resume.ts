@@ -76,6 +76,42 @@ export const resumeExperience: ResumeExperience[] = [
 
 export const resumeEducation: ResumeEducation[] = [
   {
+    degree: "GIAIC – AI & Computing",
+    institution: "Governor Initiative for Artificial Intelligence and Computing",
+    location: "Pakistan",
+    startDate: "2024-01",
+    endDate: "Present",
+    description: "Comprehensive program covering Artificial Intelligence, Machine Learning, Deep Learning, Generative AI, and modern computing paradigms.",
+    highlights: ["Generative AI & LLMs", "Machine Learning & Deep Learning", "AI Agents & RAG Systems", "Python for AI/ML", "In Progress"],
+  },
+  {
+    degree: "DAE – Software Technology",
+    institution: "Sindh Board of Technical Education (SBTE)",
+    location: "Pakistan",
+    startDate: "2022-01",
+    endDate: "Present",
+    description: "Diploma of Associate Engineering in Software Technology covering programming, databases, web development, and software engineering fundamentals.",
+    highlights: ["Programming Fundamentals", "Data Structures & Algorithms", "Database Management Systems", "Web Technologies", "Software Engineering", "Currently Studying"],
+  },
+  {
+    degree: "Intermediate – Pre-Engineering",
+    institution: "Higher Secondary School Certificate (HSSC)",
+    location: "Pakistan",
+    startDate: "2020-01",
+    endDate: "2022-12",
+    description: "Pre-Engineering stream with focus on Mathematics, Physics, and Chemistry — foundation for technical education.",
+    highlights: ["Mathematics", "Physics", "Chemistry", "Completed"],
+  },
+  {
+    degree: "Matriculation (Science)",
+    institution: "Secondary School Certificate (SSC)",
+    location: "Pakistan",
+    startDate: "2018-01",
+    endDate: "2020-12",
+    description: "Science stream with focus on Biology, Chemistry, Physics, and Mathematics.",
+    highlights: ["Biology", "Chemistry", "Physics", "Mathematics", "Completed"],
+  },
+  {
     degree: "HTML, CSS & JavaScript for Web Developers",
     institution: "The Digital Adda",
     location: "Online",

@@ -123,9 +123,9 @@ export async function submitContact(
       body: parsed.data.message,
     });
     return {
-      status: "success",
+      status: "error",
       message:
-        "Thanks — your message was received. (Email service is not configured in this environment.)",
+        "Email service is not configured. Please contact me directly at sufyanalikhansak2007@gmail.com",
     };
   }
 
@@ -136,7 +136,7 @@ export async function submitContact(
     const safeSubject = escapeHtml(parsed.data.subject);
     const safeBody = escapeHtml(parsed.data.message).replace(/\n/g, "<br/>");
 
-    await resend.emails.send({
+    const result = await resend.emails.send({
       from,
       to,
       replyTo: parsed.data.email,
@@ -152,6 +152,9 @@ export async function submitContact(
         </div>
       `,
     });
+
+    // Debug: log Resend response
+    console.log("[contact] Resend response:", result);
 
     return {
       status: "success",
