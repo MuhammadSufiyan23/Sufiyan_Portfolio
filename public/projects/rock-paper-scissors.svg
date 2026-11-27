@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+
+  <!-- Terminal Window Mockup -->
+  <rect x="80" y="60" width="1120" height="600" rx="16" fill="#020617" stroke="#334155" stroke-width="2"/>
+
+  <!-- Window Controls -->
+  <circle cx="120" cy="96" r="6" fill="#ef4444"/>
+  <circle cx="140" cy="96" r="6" fill="#f59e0b"/>
+  <circle cx="160" cy="96" r="6" fill="#10b981"/>
+  <text x="200" y="101" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="14">app.py — Rock Paper Scissors</text>
+
+  <!-- Terminal Content -->
+  <g transform="translate(120, 160)" font-family="ui-monospace, monospace">
+    <text x="0" y="30" fill="#facc15" font-size="24" font-weight="bold">✊ Rock ✋ Paper ✌️ Scissors</text>
+    <text x="0" y="70" fill="#94a3b8" font-size="18">Welcome! Best of 3 rounds.</text>
+
+    <!-- Game Visuals -->
+    <g transform="translate(0, 120)">
+      <!-- Player Side -->
+      <rect x="0" y="0" width="200" height="150" rx="12" fill="#1e293b" stroke="#60a5fa" stroke-width="2"/>
+      <text x="55" y="40" fill="#93c5fd" font-size="16" font-weight="bold">PLAYER</text>
+      <text x="70" y="100" fill="#f8fafc" font-size="50">✊</text>
+
+      <text x="240" y="80" fill="#f8fafc" font-size="30" font-weight="bold">VS</text>
+
+      <!-- Computer Side -->
+      <rect x="320" y="0" width="200" height="150" rx="12" fill="#1e293b" stroke="#f87171" stroke-width="2"/>
+      <text x="365" y="40" fill="#fca5a5" font-size="16" font-weight="bold">COMPUTER</text>
+      <text x="390" y="100" fill="#f8fafc" font-size="50">✌️</text>
+    </g>
+
+    <text x="0" y="340" fill="#4ade80" font-size="22" font-weight="bold">🏆 YOU WIN THIS ROUND!</text>
+    <text x="0" y="380" fill="#94a3b8" font-size="18">Score: You 1 - 0 Computer</text>
+    <text x="0" y="440" fill="#e2e8f0" font-size="18">Choose (Rock/Paper/Scissors): <tspan fill="#60a5fa">_</tspan></text>
+  </g>
+
+  <!-- Right side decorations -->
+  <g transform="translate(750, 200)" opacity="0.2">
+      <text x="0" y="0" fill="#f8fafc" font-size="120" font-family="system-ui">✊</text>
+      <text x="150" y="150" fill="#f8fafc" font-size="120" font-family="system-ui">✋</text>
+      <text x="50" y="300" fill="#f8fafc" font-size="120" font-family="system-ui">✌️</text>
+  </g>
+</svg>

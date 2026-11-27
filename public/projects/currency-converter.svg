@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+
+  <!-- UI Window -->
+  <rect x="150" y="100" width="980" height="520" rx="20" fill="#1e293b" stroke="#60a5fa" stroke-width="3"/>
+  <text x="200" y="160" fill="#f8fafc" font-family="Inter, sans-serif" font-size="40" font-weight="700">Currency Converter</text>
+
+  <!-- Input/Output Fields -->
+  <g transform="translate(200, 250)">
+    <rect x="0" y="0" width="350" height="80" rx="10" fill="#0f172a"/>
+    <text x="20" y="45" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="18">USD</text>
+    <text x="250" y="45" fill="#f8fafc" font-family="ui-monospace, monospace" font-size="18">100.00</text>
+
+    <text x="400" y="45" fill="#f8fafc" font-size="24">➡️</text>
+
+    <rect x="480" y="0" width="350" height="80" rx="10" fill="#0f172a"/>
+    <text x="500" y="45" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="18">PKR</text>
+    <text x="730" y="45" fill="#f8fafc" font-family="ui-monospace, monospace" font-size="18">27,800.00</text>
+  </g>
+
+  <!-- Decorative Chart -->
+  <g transform="translate(200, 400)" stroke="#60a5fa" stroke-width="4" fill="none">
+    <polyline points="0,150 150,100 300,120 450,50 600,80 750,20" stroke-linecap="round"/>
+  </g>
+</svg>

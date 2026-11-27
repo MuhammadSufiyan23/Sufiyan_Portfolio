@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+
+  <!-- Terminal Box -->
+  <rect x="100" y="80" width="1080" height="560" rx="16" fill="#030712" stroke="#4ade80" stroke-width="2"/>
+
+  <text x="140" y="140" fill="#4ade80" font-family="ui-monospace, monospace" font-size="28" font-weight="bold">$ Number Guessing Game</text>
+
+  <!-- Game UI -->
+  <g transform="translate(140, 220)" font-family="ui-monospace, monospace" fill="#f8fafc" font-size="20">
+    <text y="0">System: I have picked a number between 1 and 100.</text>
+    <text y="40">System: Can you guess it?</text>
+
+    <rect x="0" y="80" width="600" height="60" rx="8" fill="#1e293b"/>
+    <text x="20" y="120" fill="#38bdf8">User Guess: 42</text>
+
+    <text y="200" fill="#facc15">Result: Too Low! Try a higher number.</text>
+    <text y="240" fill="#f8fafc">Attempts remaining: 4</text>
+  </g>
+
+  <!-- Floating Numbers Decoration -->
+  <text x="900" y="250" fill="#334155" font-size="80" font-family="ui-monospace, monospace">87</text>
+  <text x="1000" y="450" fill="#334155" font-size="100" font-family="ui-monospace, monospace">23</text>
+  <text x="750" y="550" fill="#334155" font-size="60" font-family="ui-monospace, monospace">54</text>
+</svg>

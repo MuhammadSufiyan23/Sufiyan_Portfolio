@@ -1,0 +1,48 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0c0c0f"/>
+      <stop offset="100%" style="stop-color:#111116"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#6366f1"/>
+      <stop offset="100%" style="stop-color:#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <!-- Subtle grid dots -->
+  <pattern id="dots" x="0" y="0" width="30" height="30" patternUnits="userSpaceOnUse">
+    <circle cx="1" cy="1" r="1" fill="#ffffff" opacity="0.04"/>
+  </pattern>
+  <rect width="1200" height="630" fill="url(#dots)"/>
+  <!-- Accent glow -->
+  <ellipse cx="200" cy="315" rx="350" ry="250" fill="#6366f1" opacity="0.06"/>
+  <ellipse cx="1000" cy="315" rx="300" ry="200" fill="#8b5cf6" opacity="0.05"/>
+  <!-- Border -->
+  <rect x="40" y="40" width="1120" height="550" rx="16" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+  <!-- Live dot -->
+  <circle cx="96" cy="96" r="5" fill="#22c55e" opacity="0.9"/>
+  <text x="110" y="101" font-family="-apple-system, system-ui, sans-serif" font-size="13" fill="#ffffff" opacity="0.45" letter-spacing="2">AVAILABLE FOR OPPORTUNITIES</text>
+  <!-- Name -->
+  <text x="96" y="260" font-family="-apple-system, system-ui, sans-serif" font-size="72" font-weight="700" fill="#ffffff" letter-spacing="-2">Muhammad Sufiyan</text>
+  <!-- Role -->
+  <text x="96" y="330" font-family="-apple-system, system-ui, sans-serif" font-size="36" font-weight="400" fill="#6366f1">AI Student &amp; Developer</text>
+  <!-- Description -->
+  <text x="96" y="390" font-family="-apple-system, system-ui, sans-serif" font-size="20" fill="#ffffff" opacity="0.5">Building AI-powered apps · RAG Systems · Modern Web Experiences</text>
+  <!-- Tech pills -->
+  <rect x="96" y="440" width="110" height="36" rx="18" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1"/>
+  <text x="151" y="463" font-family="-apple-system, system-ui, sans-serif" font-size="14" fill="#ffffff" opacity="0.7" text-anchor="middle">Next.js</text>
+  <rect x="220" y="440" width="100" height="36" rx="18" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1"/>
+  <text x="270" y="463" font-family="-apple-system, system-ui, sans-serif" font-size="14" fill="#ffffff" opacity="0.7" text-anchor="middle">Python</text>
+  <rect x="334" y="440" width="90" height="36" rx="18" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1"/>
+  <text x="379" y="463" font-family="-apple-system, system-ui, sans-serif" font-size="14" fill="#ffffff" opacity="0.7" text-anchor="middle">FastAPI</text>
+  <rect x="438" y="440" width="140" height="36" rx="18" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1"/>
+  <text x="508" y="463" font-family="-apple-system, system-ui, sans-serif" font-size="14" fill="#ffffff" opacity="0.7" text-anchor="middle">Generative AI</text>
+  <rect x="592" y="440" width="90" height="36" rx="18" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1"/>
+  <text x="637" y="463" font-family="-apple-system, system-ui, sans-serif" font-size="14" fill="#ffffff" opacity="0.7" text-anchor="middle">RAG</text>
+  <!-- GitHub handle -->
+  <text x="1104" y="555" font-family="-apple-system, system-ui, sans-serif" font-size="14" fill="#ffffff" opacity="0.3" text-anchor="end">github.com/MuhammadSufiyan23</text>
+  <!-- Accent bar -->
+  <rect x="96" y="295" width="60" height="3" rx="2" fill="url(#accent)"/>
+</svg>
