@@ -2,8 +2,8 @@
 
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { X } from "lucide-react";
-import { navItems } from "@/data/navigation";
+import { FileText, X } from "lucide-react";
+import { navItems, siteConfig } from "@/data/navigation";
 import { Button } from "@/components/ui/Button";
 import { ThemeToggle } from "@/components/ui/ThemeToggle";
 import { cn } from "@/lib/utils";
@@ -112,7 +112,16 @@ export function MobileMenu({ open, onClose }: MobileMenuProps) {
                 })}
               </ul>
             </nav>
-            <div className="border-t border-border p-4">
+            <div className="border-t border-border p-4 flex flex-col gap-2.5">
+              <a
+                href={siteConfig.resumeUrl}
+                target="_blank"
+                rel="noreferrer noopener"
+                className="inline-flex h-11 w-full items-center justify-center gap-2 rounded-md border border-border bg-card px-4 text-sm font-medium text-foreground transition hover:bg-secondary"
+              >
+                <FileText className="h-4 w-4 text-accent" />
+                View Resume PDF
+              </a>
               <Button
                 onClick={() => {
                   onClose();

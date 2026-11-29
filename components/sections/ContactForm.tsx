@@ -58,6 +58,7 @@ export function ContactForm() {
   const formRef = useRef<HTMLFormElement>(null);
   const [state, formAction] = useFormState(submitContact, initialState);
   const [copied, setCopied] = useState(false);
+  const [isSuccess, setIsSuccess] = useState(false);
 
   const {
     register,
@@ -85,6 +86,8 @@ export function ContactForm() {
     if (state.status === "success" && state.message) {
       toastSuccess(state.message);
       reset();
+      setIsSuccess(true);
+      setTimeout(() => setIsSuccess(false), 5000);
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [state]);
@@ -114,9 +117,23 @@ export function ContactForm() {
             ref={formRef}
             action={formAction}
             noValidate
-            className="rounded-xl border border-border bg-card/50 p-5 sm:p-6"
+            className={cn(
+              "relative rounded-xl border bg-card/50 p-5 sm:p-6 transition-all duration-300",
+              isSuccess ? "border-emerald-500/50 shadow-[0_0_25px_rgba(16,185,129,0.12)]" : "border-border"
+            )}
             aria-label="Contact form"
           >
+            {isSuccess && (
+              <div className="absolute inset-0 z-10 flex flex-col items-center justify-center rounded-xl bg-card/95 p-6 text-center backdrop-blur-sm animate-in fade-in zoom-in-95 duration-200">
+                <div className="mb-3 flex h-12 w-12 items-center justify-center rounded-full bg-emerald-500/10 text-emerald-500">
+                  <Check className="h-6 w-6" />
+                </div>
+                <h3 className="text-base font-semibold text-foreground">Message Sent Successfully!</h3>
+                <p className="mt-1 max-w-xs text-sm text-muted-foreground">
+                  Thank you for reaching out. I have received your message and will get back to you shortly.
+                </p>
+              </div>
+            )}
             {/* Honeypot */}
             <input
               type="text"

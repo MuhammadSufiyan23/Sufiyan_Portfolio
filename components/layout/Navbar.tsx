@@ -1,12 +1,12 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Menu } from "lucide-react";
+import { FileText, Menu } from "lucide-react";
 import { Logo } from "./Logo";
 import { ThemeToggle } from "@/components/ui/ThemeToggle";
 import { Button } from "@/components/ui/Button";
 import { MobileMenu } from "./MobileMenu";
-import { navItems } from "@/data/navigation";
+import { navItems, siteConfig } from "@/data/navigation";
 import { cn } from "@/lib/utils";
 
 export function Navbar() {
@@ -97,6 +97,16 @@ export function Navbar() {
 
           <div className="flex items-center gap-2">
             <ThemeToggle className="hidden sm:inline-flex" />
+            <a
+              href={siteConfig.resumeUrl}
+              target="_blank"
+              rel="noreferrer noopener"
+              aria-label="View Resume"
+              className="hidden h-9 items-center justify-center gap-1.5 rounded-md border border-border bg-card/60 px-3.5 text-sm font-medium text-foreground transition-colors hover:bg-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:inline-flex"
+            >
+              <FileText className="h-3.5 w-3.5 text-accent" />
+              Resume
+            </a>
             <Button
               size="sm"
               onClick={() => handleNav("#contact")}

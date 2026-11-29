@@ -1,7 +1,7 @@
 "use client";
 
 import { motion, useReducedMotion } from "framer-motion";
-import { ArrowRight, Github, Linkedin, Mail, Sparkles } from "lucide-react";
+import { ArrowRight, FileText, Github, Linkedin, Mail, Sparkles } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { siteConfig, socialLinks } from "@/data/navigation";
 import { HeroVisual } from "./HeroVisual";
@@ -66,20 +66,33 @@ export function Hero() {
 
           <motion.div
             {...fadeUp(0.28)}
-            className="mt-8 flex flex-wrap items-center gap-3"
+            className="mt-8 flex flex-wrap items-center gap-2.5 sm:gap-3"
           >
             <Button
               size="lg"
+              className="flex-1 sm:flex-initial"
               onClick={() => {
                 document.getElementById("projects")?.scrollIntoView({ behavior: "smooth" });
               }}
               rightIcon={<ArrowRight className="h-4 w-4" />}
             >
-              View Projects
+              Projects
             </Button>
             <Button
               size="lg"
               variant="outline"
+              className="flex-1 sm:flex-initial"
+              onClick={() => {
+                document.getElementById("resume")?.scrollIntoView({ behavior: "smooth" });
+              }}
+              leftIcon={<FileText className="h-4 w-4 text-accent" />}
+            >
+              Resume
+            </Button>
+            <Button
+              size="lg"
+              variant="outline"
+              className="w-full sm:w-auto"
               onClick={() => {
                 document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" });
               }}
