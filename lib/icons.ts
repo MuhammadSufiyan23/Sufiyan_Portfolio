@@ -37,6 +37,10 @@ import {
   Wand2,
   Zap,
   BookOpen,
+  FileText,
+  Instagram,
+  Megaphone,
+  Pencil,
   type LucideIcon,
 } from "lucide-react";
 
@@ -74,6 +78,10 @@ const REGISTRY: Record<string, LucideIcon> = {
   Wand2,
   Zap,
   BookOpen,
+  FileText,
+  Instagram,
+  Megaphone,
+  Pencil,
 };
 
 export function getIcon(name: string): LucideIcon {

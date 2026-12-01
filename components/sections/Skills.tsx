@@ -31,7 +31,7 @@ export function Skills() {
           description="An honest, categorized view of what I use day-to-day. I prefer depth in fewer areas over shallow familiarity across many."
         />
 
-        <RevealGroup className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <RevealGroup className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {skillCategories.map((cat) => (
             <RevealItem
               key={cat.id}
