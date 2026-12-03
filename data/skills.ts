@@ -15,6 +15,8 @@ export const skillCategories: SkillCategory[] = [
       { name: "LLM Applications", icon: "Brain", level: "proficient" },
       { name: "Embeddings", icon: "Network", level: "familiar" },
       { name: "AI API Integration", icon: "Plug", level: "proficient" },
+      { name: "Claude Code", icon: "Terminal", level: "proficient" },
+      { name: "Vibe Coding", icon: "Zap", level: "proficient" },
     ],
   },
   {

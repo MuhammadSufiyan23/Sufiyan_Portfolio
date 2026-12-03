@@ -4,6 +4,7 @@ import { motion, useReducedMotion } from "framer-motion";
 import { Section, SectionHeader } from "@/components/ui/Section";
 import { stats } from "@/data/navigation";
 import { Reveal } from "@/components/ui/Motion";
+import { Terminal } from "lucide-react";
 
 const principles = [
   {
@@ -85,6 +86,24 @@ export function About() {
               </Reveal>
             ))}
           </div>
+
+          <Reveal delay={0.3}>
+            <div className="mt-6 rounded-xl border-2 border-accent/30 bg-accent/5 p-5">
+              <div className="flex items-center gap-2 mb-2">
+                <span className="inline-flex h-5 w-5 items-center justify-center rounded bg-accent/20">
+                  <Terminal className="h-3 w-3 text-accent" />
+                </span>
+                <span className="text-sm font-semibold text-foreground">
+                  AI-Native Development Workflow
+                </span>
+              </div>
+              <p className="text-sm text-muted-foreground">
+                Proficient in <span className="text-foreground font-medium">Claude Code</span> for
+                agentic AI-assisted development and <span className="text-foreground font-medium">Vibe Coding</span>
+                — leveraging LLM-native workflows to ship production-grade software faster.
+              </p>
+            </div>
+          </Reveal>
         </div>
 
         <div className="mt-12 grid grid-cols-2 gap-3 sm:grid-cols-4 sm:gap-4">

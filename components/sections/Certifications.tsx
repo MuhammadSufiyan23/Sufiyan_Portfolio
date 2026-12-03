@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import Image from "next/image";
-import { Award, ExternalLink, Search, X } from "lucide-react";
+import { Award, Search, X } from "lucide-react";
 import { Section, SectionHeader } from "@/components/ui/Section";
 import { Modal } from "@/components/ui/Modal";
 import { certifications } from "@/data/certifications";
@@ -139,17 +139,6 @@ export function Certifications() {
                   <span className="rounded-md border border-border bg-card/50 px-2 py-1 text-xs text-muted-foreground">
                     ID: {filtered[open].credentialId}
                   </span>
-                )}
-                {filtered[open]?.verificationUrl && (
-                  <a
-                    href={filtered[open].verificationUrl}
-                    target="_blank"
-                    rel="noreferrer noopener"
-                    className="inline-flex items-center gap-1.5 text-xs font-medium text-foreground transition hover:text-accent"
-                  >
-                    Verify
-                    <ExternalLink className="h-3.5 w-3.5" />
-                  </a>
                 )}
               </div>
             </div>

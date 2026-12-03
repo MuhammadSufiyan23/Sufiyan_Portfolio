@@ -57,4 +57,11 @@ export const journey: JourneyMilestone[] = [
       "Currently focused on Physical AI, advanced retrieval, and shipping polished production work.",
     icon: "Trophy",
   },
+  {
+    year: "AI-Native",
+    title: "AI-Native Development",
+    description:
+      "Adopted Claude Code for agentic AI-assisted workflows and Vibe Coding — leveraging LLMs as true development partners to ship production-grade software faster.",
+    icon: "Terminal",
+  },
 ];
